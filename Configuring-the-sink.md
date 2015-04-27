@@ -1,7 +1,4 @@
-###Via Code
-
-
-## Getting started
+##Via Code
 
 To get started install the *Serilog.Sinks.Splunk* package from Visual Studio's *NuGet* console:
 
@@ -46,6 +43,6 @@ var log = new LoggerConfiguration()
      .WriteTo.SplunkViaHttp(serilogContext, 10, TimeSpan.FromSeconds(5))
     .CreateLogger();
 ```
-###Via App Settings
+##Via App Settings
 
 *TODO*
