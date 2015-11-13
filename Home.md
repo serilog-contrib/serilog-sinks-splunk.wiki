@@ -6,3 +6,5 @@ To help you get started check out the following links:
 
  - [Configuring Serilog to log to Splunk](https://github.com/serilog/serilog-sinks-splunk/wiki/Configuring-the-sink)
  - [Setting up Splunk](https://github.com/serilog/serilog-sinks-splunk/wiki/Setting-up-Splunk)
+
+A list of issues can be found or added to over at [the Serilog Issue List](https://github.com/serilog/serilog/labels/splunk)
