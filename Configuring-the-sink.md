@@ -1,11 +1,3 @@
-##Install NuGet packages
-
-To get started install the *Serilog.Sinks.Splunk* package from Visual Studio's *NuGet* console:
-
-```powershell
-PM> Install-Package Serilog.Sinks.Splunk
-```
-
 To get started install the *Serilog.Sinks.Splunk* package from Visual Studio's *NuGet* console:
 
 ```powershell
