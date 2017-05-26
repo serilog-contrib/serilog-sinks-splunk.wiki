@@ -9,10 +9,25 @@ Using the new Event Collector in Splunk 6.3, you would configure a sink using:
 
 ```csharp 
 var log = new LoggerConfiguration()
-    .WriteTo.SplunkViaEventCollector(
+    .WriteTo.EventCollector(
         "https://mysplunk:8088/services/collector", "myeventcollectortoken")
     .CreateLogger();
 ```
+## Inject a compact Splunk Json formatter for EventCollector
+By default, the formatter used is a `SplunkJsonFormatter`. If you are in the need of logging the events to Splunk in compact format, you can inject and existing formatter, or your custom made.
+
+**Note**. Sample is for `EventCollector` but similar construct exist for `TCP` & `UDP`.
+
+```csharp
+var log = new LoggerConfiguration()
+    .WriteTo.EventCollector(
+        "https://mysplunk:8088/services/collector", "myeventcollectortoken",
+        new CompactSplunkJsonFormatter(),
+        //OPTIONALS (defaults shown)
+        restrictedToMinimumLevel: LevelAlias.Minimum)
+    .CreateLogger();
+```
+
 
 ## Log using TCP
 To setup logging to Splunk using TCP, the simplest construct would be:
