@@ -9,7 +9,13 @@ To help you get started check out the following links:
 
 A list of issues can be found or added to over at [the Issue List](https://github.com/serilog/serilog-sinks-splunk/issues)
 
-## Windows TLS 1.2
+## 4.0.0+ Breaking Changes
+
+### Event Collector Path
+
+Version 3.7.0 used URI path of `services/collector`. 4+ uses `services/collector/event`, you may need to alter this in your configuration.
+
+### Windows TLS 1.2
 
 Occasionally, Windows servers running .Net Framework applications may continue to use TLS 1.0 to attempt connections to Splunk. If you experience this issue, you can force all .Net Framework applications to use TLS 1.2 with the following registry entry:
 
